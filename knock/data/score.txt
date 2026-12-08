@@ -1,0 +1,5 @@
+yama 900
+kami 750
+sudachi 600
+awa 450
+naruto 300

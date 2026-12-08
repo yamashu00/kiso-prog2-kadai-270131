@@ -1,0 +1,5 @@
+Hello, Kamiyama!
+This is a sample text file.
+C言語でファイルを読む練習です。
+神山まるごと高専
+The last line.
