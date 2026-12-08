@@ -20,6 +20,10 @@
  *   1行の入力は fgets。int count[26] を用意して、'a' を0番、'b' を1番…として数える。
  *   大文字を小文字にするには tolower（#include <ctype.h>）。
  *
+ * 【フォームに書く答え】
+ *   「Kamiyama Marugoto College of Technology and Entrepreneurship」を入れたとき、e は何回？
+ *   → 答えは半角で入力する。
+ *
  * ----------------------------------------------------------
  * 何をするプログラムか：
  * 工夫したところ：
